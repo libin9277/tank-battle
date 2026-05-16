@@ -1,0 +1,91 @@
+{
+  "apps": [
+    {
+      "slug": "demo",
+      "name": "示例应用",
+      "description": "一个简单的计数器应用，用于验证 AIXM 平台的 iframe 预览功能是否正常工作。",
+      "tags": [
+        "demo",
+        "html"
+      ],
+      "thumbnail": "/thumbnails/demo.png",
+      "entryUrl": "/apps/demo/index.html",
+      "createdAt": "2026-05-16T10:00:00.000Z",
+      "updatedAt": "2026-05-16T11:26:56.146Z"
+    },
+    {
+      "slug": "my-sum",
+      "name": "第三方数据转发平台",
+      "description": "数据转发平台",
+      "tags": [
+        "html"
+      ],
+      "thumbnail": "/thumbnails/my-sum.png",
+      "entryUrl": "/apps/my-sum/index.html",
+      "createdAt": "2026-05-16T03:03:58.454Z",
+      "updatedAt": "2026-05-16T11:28:28.890Z"
+    },
+    {
+      "slug": "todo-app",
+      "name": "Todo List",
+      "description": "简单的待办事项应用，支持添加、完成和删除任务。",
+      "tags": [
+        "demo",
+        "html",
+        "工具"
+      ],
+      "thumbnail": "/thumbnails/todo-app.png",
+      "entryUrl": "/apps/todo-app/index.html",
+      "createdAt": "2026-05-16T11:05:00.000Z",
+      "updatedAt": "2026-05-16T11:26:40.058Z"
+    },
+    {
+      "slug": "my-xlr",
+      "name": "数学小乐园 — 幼儿大班趣味数学",
+      "description": "数学小乐园 — 幼儿大班趣味数学",
+      "tags": [
+        "ui"
+      ],
+      "thumbnail": "/thumbnails/my-xlr.png",
+      "entryUrl": "/apps/my-xlr/index.html",
+      "createdAt": "2026-05-16T03:08:00.092Z",
+      "updatedAt": "2026-05-16T11:28:12.422Z"
+    },
+    {
+      "slug": "ccskill",
+      "name": "Claude Code Skill",
+      "description": "通过本教程，你将学会如何创建强大的自定义技能，扩展 Claude Code 的能力，自动化你的开发工作流",
+      "tags": [
+        "html"
+      ],
+      "thumbnail": "/thumbnails/skill.png",
+      "entryUrl": "/apps/ccskill/index.html",
+      "createdAt": "2026-05-16T11:06:34.771Z",
+      "updatedAt": "2026-05-16T11:16:06.671Z"
+    },
+    {
+      "slug": "dashboard",
+      "name": "DataFlow",
+      "description": "DataFlow 是新一代智能分析平台，将复杂数据转化为可执行的洞察。实时监控、AI 预测、一站式仪表盘，让您的业务决策更精准。",
+      "tags": [
+        "html"
+      ],
+      "thumbnail": "/thumbnails/dashboard.png",
+      "entryUrl": "/apps/dashboard/index.html",
+      "createdAt": "2026-05-16T11:07:48.278Z",
+      "updatedAt": "2026-05-16T11:26:15.300Z"
+    },
+    {
+      "slug": "pet-grooming",
+      "name": "宠物美容",
+      "description": "专业美容师团队，温柔呵护每一只毛孩子。从洗澡美容到精致造型，我们用爱打造最完美的萌宠体验。",
+      "tags": [
+        "html"
+      ],
+      "thumbnail": "/thumbnails/pet-grooming.png",
+      "entryUrl": "/apps/pet-grooming/index.html",
+      "createdAt": "2026-05-16T11:08:47.874Z",
+      "updatedAt": "2026-05-16T11:25:59.449Z"
+    }
+  ]
+}
